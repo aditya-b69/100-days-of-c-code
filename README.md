@@ -76,3 +76,23 @@ Track my daily problem-solving progress for the 100 Days of Code challenge.
 | Day 68 | Q118: Find Missing Number (0 to n) | [day68/q118_missing_number.c](day68/q118_missing_number.c) | Completed |
 | Day 69 | Q119: Find Repeated Element in Single Iteration | [day69/q119_find_duplicate.c](day69/q119_find_duplicate.c) | Completed |
 | Day 70 | Q120: Convert String to Sentence Case | [day70/q120_sentence_case.c](day70/q120_sentence_case.c) | Completed |
+| Day 71 | Q121: Write Name and Age to info.txt | [day71/q121_write_info.c](day71/q121_write_info.c) | Completed |
+| Day 72 | Q122: Read File Contents Using fgets() | [day72/q122_read_file_fgets.c](day72/q122_read_file_fgets.c) | Completed |
+| Day 73 | Q123: Count Characters, Words, and Lines in File | [day73/q123_count_file_stats.c](day73/q123_count_file_stats.c) | Completed |
+| Day 74 | Q124: Copy Content From Source to Destination File | [day74/q124_copy_file.c](day74/q124_copy_file.c) | Completed |
+| Day 75 | Q125: Append New Line to Existing File | [day75/q125_append_file.c](day75/q125_append_file.c) | Completed |
+| Day 76 | Q126: Check If File Exists Before Reading | [day76/q126_check_file_exists.c](day76/q126_check_file_exists.c) | Completed |
+| Day 77 | Q127: Convert File Text to Uppercase | [day77/q127_file_to_uppercase.c](day77/q127_file_to_uppercase.c) | Completed |
+| Day 78 | Q128: Count Vowels and Consonants in File | [day78/q128_count_vowels_file.c](day78/q128_count_vowels_file.c) | Completed |
+| Day 79 | Q129: Sum and Average of Numbers in File | [day79/q129_numbers_sum_avg.c](day79/q129_numbers_sum_avg.c) | Completed |
+| Day 80 | Q130: Store and Read Student Records in File | [day80/q130_student_records.c](day80/q130_student_records.c) | Completed |
+| Day 81 | Q131: Enum for Days of the Week | [day81/q131_enum_days.c](day81/q131_enum_days.c) | Completed |
+| Day 82 | Q132: Traffic Lights Enum | [day82/q132_enum_traffic_light.c](day82/q132_enum_traffic_light.c) | Completed |
+| Day 83 | Q133: Enum for Months and Days Count | [day83/q133_enum_months.c](day83/q133_enum_months.c) | Completed |
+| Day 84 | Q134: Status Codes Enum | [day84/q134_enum_status.c](day84/q134_enum_status.c) | Completed |
+| Day 85 | Q135: Enum With Explicit Values Starting From 10 | [day85/q135_enum_explicit_values.c](day85/q135_enum_explicit_values.c) | Completed |
+| Day 86 | Q136: Menu Choices Using Enum and Switch | [day86/q136_enum_menu_calculator.c](day86/q136_enum_menu_calculator.c) | Completed |
+| Day 87 | Q137: User Roles Enum | [day87/q137_enum_user_roles.c](day87/q137_enum_user_roles.c) | Completed |
+| Day 88 | Q138: Print Enum Names and Values Using Loop | [day88/q138_enum_loop_print.c](day88/q138_enum_loop_print.c) | Completed |
+| Day 89 | Q139: Demonstrate Enums Store Integers | [day89/q139_enum_integers.c](day89/q139_enum_integers.c) | Completed |
+```[cite: 15, 16]
