@@ -103,4 +103,3 @@ Track my daily problem-solving progress for the 100 Days of Code challenge.
 | Day 94 | Q144: Pass Structure to Function | [day94/q144_pass_struct_function.c](day94/q144_pass_struct_function.c) | Completed |
 | Day 95 | Q145: Return Top Student Structure from Function | [day95/q145_return_top_student.c](day95/q145_return_top_student.c) | Completed |
 | Day 96 | Q146: Employee Structure with Nested Date | [day96/q146_nested_employee_date.c](day96/q146_nested_employee_date.c) | Completed |
-```[cite: 17, 18]
