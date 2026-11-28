@@ -96,3 +96,11 @@ Track my daily problem-solving progress for the 100 Days of Code challenge.
 | Day 88 | Q138: Print Enum Names and Values Using Loop | [day88/q138_enum_loop_print.c](day88/q138_enum_loop_print.c) | Completed |
 | Day 89 | Q139: Demonstrate Enums Store Integers | [day89/q139_enum_integers.c](day89/q139_enum_integers.c) | Completed |
 ```[cite: 15, 16]
+| Day 90 | Q140: Struct with Enum Gender | [day90/q140_struct_enum_gender.c](day90/q140_struct_enum_gender.c) | Completed |
+| Day 91 | Q141: Read and Print Student Structure | [day91/q141_student_struct.c](day91/q141_student_struct.c) | Completed |
+| Day 92 | Q142: Array of 5 Student Structures | [day92/q142_students_array.c](day92/q142_students_array.c) | Completed |
+| Day 93 | Q143: Student with Highest Marks | [day93/q143_highest_marks_student.c](day93/q143_highest_marks_student.c) | Completed |
+| Day 94 | Q144: Pass Structure to Function | [day94/q144_pass_struct_function.c](day94/q144_pass_struct_function.c) | Completed |
+| Day 95 | Q145: Return Top Student Structure from Function | [day95/q145_return_top_student.c](day95/q145_return_top_student.c) | Completed |
+| Day 96 | Q146: Employee Structure with Nested Date | [day96/q146_nested_employee_date.c](day96/q146_nested_employee_date.c) | Completed |
+```[cite: 17, 18]
