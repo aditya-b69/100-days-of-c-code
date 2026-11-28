@@ -61,3 +61,18 @@ Track my daily problem-solving progress for the 100 Days of Code challenge.
 | Day 53 | Q103: Leftmost Pivot Index of Array (O(n)) | [day53/q103_pivot_index.c](day53/q103_pivot_index.c) | Completed |
 | Day 54 | Q104: Pivot Integer from 1 to n (O(1)) | [day54/q104_pivot_integer.c](day54/q104_pivot_integer.c) | Completed |
 | Day 55 | Q105: Majority Element via Boyer-Moore (O(n)) | [day55/q105_majority_element.c](day55/q105_majority_element.c) | Completed |
+| Day 56 | Q106: Next Greater Element (Brute Force) | [day56/q106_next_greater_element.c](day56/q106_next_greater_element.c) | Completed |
+| Day 57 | Q107: Previous Greater Element (Brute Force) | [day57/q107_prev_greater_element.c](day57/q107_prev_greater_element.c) | Completed |
+| Day 58 | Q108: Product of Array Except Self | [day58/q108_product_except_self.c](day58/q108_product_except_self.c) | Completed |
+| Day 59 | Q109: Maximum Sum of Subarrays of Size k | [day59/q109_max_sum_subarray_k.c](day59/q109_max_sum_subarray_k.c) | Completed |
+| Day 60 | Q110: Maximum Element in Each Window of Size k | [day60/q110_max_in_window_k.c](day60/q110_max_in_window_k.c) | Completed |
+| Day 61 | Q111: First Negative Integer in Each Window of Size k | [day61/q111_first_negative_window.c](day61/q111_first_negative_window.c) | Completed |
+| Day 62 | Q112: Maximum Subarray Sum (Kadane's Algorithm) | [day62/q112_kadanes_algorithm.c](day62/q112_kadanes_algorithm.c) | Completed |
+| Day 63 | Q113: Find kth Smallest Element in Array | [day63/q113_kth_smallest.c](day63/q113_kth_smallest.c) | Completed |
+| Day 64 | Q114: Longest Substring Without Repeating Characters | [day64/q114_longest_unique_substring.c](day64/q114_longest_unique_substring.c) | Completed |
+| Day 65 | Q115: Check Valid Anagram | [day65/q115_valid_anagram.c](day65/q115_valid_anagram.c) | Completed |
+| Day 66 | Q116: Two Sum (Target Indices) | [day66/q116_two_sum.c](day66/q116_two_sum.c) | Completed |
+| Day 67 | Q117: Merge Two Sorted Arrays | [day67/q117_merge_sorted_arrays.c](day67/q117_merge_sorted_arrays.c) | Completed |
+| Day 68 | Q118: Find Missing Number (0 to n) | [day68/q118_missing_number.c](day68/q118_missing_number.c) | Completed |
+| Day 69 | Q119: Find Repeated Element in Single Iteration | [day69/q119_find_duplicate.c](day69/q119_find_duplicate.c) | Completed |
+| Day 70 | Q120: Convert String to Sentence Case | [day70/q120_sentence_case.c](day70/q120_sentence_case.c) | Completed |
